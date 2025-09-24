@@ -1,0 +1,13 @@
+Product_Category,Price,Revenue,Discount,Units_Sold
+Electronics,500,1500,10,3
+Electronics,1200,2400,15,2
+Groceries,50,500,5,10
+Groceries,80,1200,10,15
+Clothing,300,900,20,3
+Clothing,150,600,25,4
+Electronics,2000,4000,5,2
+Clothing,250,1250,15,5
+Groceries,40,400,5,10
+Electronics,900,2700,10,3
+Clothing,400,1200,30,3
+Groceries,60,480,5,8
